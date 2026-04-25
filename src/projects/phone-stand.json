@@ -1,0 +1,76 @@
+{
+  "id": "phone-stand",
+  "title": "Phone Stand",
+  "description": "a simple angled stand so you can actually see your screen.",
+  "difficulty": 3,
+  "estimatedMinutes": 20,
+  "requiresCompletion": ["keychain"],
+  "skillsLearned": ["rotation", "angles", "complex grouping"],
+  "steps": [
+    {
+      "title": "Open a new design",
+      "instruction": "New design in Tinkercad. Fresh gray workplane, let's go.",
+      "hint": "Dashboard → Create new design."
+    },
+    {
+      "title": "Create the main back support",
+      "instruction": "Drag a Box onto the workplane. Set dimensions: Width = 70, Length = 5, Height = 90. This tall thin slab is the back of the stand — the part your phone leans against.",
+      "hint": "W=70, L=5, H=90. It'll look like a tall skinny wall standing up."
+    },
+    {
+      "title": "Tilt the back support backward",
+      "instruction": "Select the back support box. Use the rotation handles to rotate it around the X axis by -15 degrees. This tilts it slightly backward so the phone angles toward you when it sits in the stand.",
+      "hint": "Select the tall box. Use the curved rotation arrow on the left/right side (X axis rotation). Type -15. The slab should tip backward a bit."
+    },
+    {
+      "title": "Create the base plate",
+      "instruction": "Drag another Box onto the workplane. Set dimensions: Width = 70, Length = 60, Height = 4. This is the flat bottom that sits on your desk.",
+      "hint": "W=70, L=60, H=4. Flat and wide."
+    },
+    {
+      "title": "Position the back support on the base",
+      "instruction": "Move the tilted back slab so its bottom edge sits at the back of the base plate. In side view (press '1'), the back slab should lean backward from the rear edge of the base.",
+      "hint": "Press 1 for side view. The bottom of the tall tilted slab should touch the top surface of the base, positioned at the back edge (far side from you)."
+    },
+    {
+      "title": "Create the phone ledge",
+      "instruction": "Drag a Box. Set dimensions: Width = 70, Length = 12, Height = 6. This small lip at the bottom front of the stand is what the phone rests on.",
+      "hint": "W=70, L=12, H=6. Basically a little shelf."
+    },
+    {
+      "title": "Position the ledge at the front of the base",
+      "instruction": "Move the ledge box to sit on top of the base plate, at the front edge. In side view, it should be at the front bottom, sticking up like a small stop for your phone.",
+      "hint": "Side view (press 1): the ledge sits on top of the base plate at the near/front edge. It should stick up 6mm."
+    },
+    {
+      "title": "Create a support triangle",
+      "instruction": "Drag a Roof shape (the triangle/wedge) from the shape panel onto the workplane. If you don't see a Roof shape, use a Box instead and we'll cut it into a wedge with a hole.",
+      "hint": "Look for a Roof or Wedge shape in the right panel. It might be labeled 'Roof'. Drag it out. If it's not there, use a Box at W=20, L=40, H=40."
+    },
+    {
+      "title": "Resize and position the support wedge",
+      "instruction": "Resize the wedge/roof shape to: Width = 10, Length = 40, Height = 40. Position it under the tilted back slab, in the middle, to brace it at the angle. It should fill the gap between the base and the leaning back.",
+      "hint": "This is the structural brace. It sits under the tilted slab and connects it to the base. Center it front-to-back and left-right relative to the back slab."
+    },
+    {
+      "title": "Cut a slot for the cable",
+      "instruction": "Drag a Box, set W=10, L=8, H=15, switch it to Hole. Position it at the bottom center of the back slab — this is a channel so you can run your charging cable through.",
+      "hint": "W=10, L=8, H=15, set to Hole. Place it at the bottom center of the tall back slab. It should cut a notch at the base for your cable to feed through."
+    },
+    {
+      "title": "Select all and Group",
+      "instruction": "Select everything (Ctrl+A) and Group (Ctrl+G). All pieces should merge and all holes should be cut.",
+      "hint": "Ctrl+A then Ctrl+G. The stand should now be one unified piece with the cable notch cut into it."
+    },
+    {
+      "title": "Inspect the stand",
+      "instruction": "Orbit around. Check that: the base is flat, the back support is angled, the phone ledge sticks up at the front, and the cable slot is at the bottom. Looking like a real stand?",
+      "hint": "Right click drag to orbit. If anything looks wrong, Ctrl+Z to undo grouping and fix the pieces."
+    },
+    {
+      "title": "Export as STL",
+      "instruction": "Export → .STL. This one benefits from 30%+ infill since it needs to hold weight. Print with supports if your printer needs them for the angled surface.",
+      "hint": "Top right → Export → STL. The angled surfaces may need supports depending on your printer — check in your slicer."
+    }
+  ]
+}

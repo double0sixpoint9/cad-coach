@@ -1,0 +1,70 @@
+{
+  "id": "cable-clip",
+  "title": "Cable Clip",
+  "description": "clip this to your desk and stop losing your charging cable.",
+  "difficulty": 2,
+  "estimatedMinutes": 15,
+  "skillsLearned": ["measurements", "rotating shapes", "combining solids"],
+  "steps": [
+    {
+      "title": "Open a new design",
+      "instruction": "Start a fresh design in Tinkercad. You know the drill — orange button, gray workplane.",
+      "hint": "Dashboard → Create new design."
+    },
+    {
+      "title": "Place a flat Box for the base",
+      "instruction": "Drag a Box from the right panel onto the workplane. Set its dimensions: Width = 30, Length = 20, Height = 4. This is the flat part that sits on your desk.",
+      "hint": "Drag Box onto workplane, then in the dimension panel (bottom right) set W=30, L=20, H=4."
+    },
+    {
+      "title": "Add a tall thin Box for the cable channel",
+      "instruction": "Drag a second Box onto the workplane. Set it to: Width = 12, Length = 20, Height = 20. This will become the upright part that holds the cable.",
+      "hint": "Second box dimensions: W=12, L=20, H=20. It'll look like a tall brick standing up."
+    },
+    {
+      "title": "Position the upright on the base",
+      "instruction": "Move the tall box so it sits centered on top of the flat base. Use top-down view (press '2') to center it left-right. In side view (press '1'), make sure the tall box is sitting on top of the base, not floating.",
+      "hint": "Top view (press 2): center the tall box horizontally on the base. Side view (press 1): the bottom of the tall box should touch the top of the flat base."
+    },
+    {
+      "title": "Create a cylinder for the cable hole",
+      "instruction": "In the right shape panel, drag a Cylinder onto the workplane. We'll use this to punch a rounded channel through the upright piece.",
+      "hint": "Cylinder is in the right panel, looks like a 3D circle. Drag it out anywhere."
+    },
+    {
+      "title": "Resize the cylinder",
+      "instruction": "Select the cylinder. Set its dimensions: Width = 8, Length = 8, Height = 25. This makes a tube sized for a USB cable. Switch it to 'Hole' in the inspector.",
+      "hint": "W=8, L=8, H=25. Then in the right inspector panel, switch from Solid to Hole. It'll turn gray."
+    },
+    {
+      "title": "Rotate the cylinder 90 degrees",
+      "instruction": "With the hole-cylinder selected, find the rotation handles (curved arrows at the top). Click the rotation handle that rotates around the Y axis, and type 90. This lays the cylinder on its side so it cuts through the upright horizontally.",
+      "hint": "Select the cylinder. Look for the curved rotation arrows. Click the one that tips it forward/backward (Y axis). Type 90 and press Enter. The cylinder should now be laying on its side."
+    },
+    {
+      "title": "Position the cylinder through the upright",
+      "instruction": "Move the cylinder so it goes through the upright piece, about 12mm up from the base. In front view (press '3'), center it in the upright horizontally. The cylinder should poke out both sides.",
+      "hint": "Press 3 for front view. The cylinder should be centered inside the tall box, going all the way through left to right. Adjust height so the hole is in the middle-ish of the upright."
+    },
+    {
+      "title": "Add a slit opening at the top",
+      "instruction": "Drag another Box onto the workplane and set it to: Width = 4, Length = 22, Height = 20. Switch it to Hole. Position it at the top of the upright, centered left-right. This creates an opening so you can snap the cable in.",
+      "hint": "W=4, L=22, H=20. Switch to Hole. Center it on top of the tall box — it should create a slot opening at the top of the channel."
+    },
+    {
+      "title": "Select all and Group",
+      "instruction": "Select everything on the workplane (click and drag a selection box, or Ctrl+A). Then hit Group (Ctrl+G or the toolbar button). All the holes get cut and the pieces fuse together.",
+      "hint": "Ctrl+A to select all, then Ctrl+G to group. You should now see a clip shape with a hole through it and a slot at the top."
+    },
+    {
+      "title": "Check the clip in 3D",
+      "instruction": "Orbit around your design (right-click drag). Make sure you can see: the flat base, the upright with a round hole through it, and a slot opening at the top. If anything looks off, Ctrl+Z to undo grouping and adjust.",
+      "hint": "Right click + drag to orbit. The cable slot at the top should connect to the round hole in the middle. If not, undo and reposition the slot box."
+    },
+    {
+      "title": "Export as STL",
+      "instruction": "Export → .STL and download. Print at 20% infill or higher. You can glue this under your desk or stick it down with double-sided tape.",
+      "hint": "Top right → Export → STL. Done!"
+    }
+  ]
+}

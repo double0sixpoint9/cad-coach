@@ -1,0 +1,75 @@
+{
+  "id": "hex-coaster",
+  "title": "Hex Coaster",
+  "description": "hexagonal coaster with a little lip so your mug doesn't slide off.",
+  "difficulty": 2,
+  "estimatedMinutes": 15,
+  "skillsLearned": ["polygon shape", "scaling", "workplane tool"],
+  "steps": [
+    {
+      "title": "Open a new design",
+      "instruction": "New design in Tinkercad. Gray workplane, ready to go.",
+      "hint": "Dashboard → Create new design."
+    },
+    {
+      "title": "Find the Polygon shape",
+      "instruction": "In the right shape panel, scroll down to find the 'Polygon' shape. It's a flat multi-sided shape. Drag it onto the workplane.",
+      "hint": "The Polygon shape is in the right panel. It might be under 'Basic Shapes' or you may need to scroll. It looks like a flat hexagon/stop sign."
+    },
+    {
+      "title": "Set the polygon to 6 sides",
+      "instruction": "With the polygon selected, look at the inspector panel on the right. Find the 'Sides' or 'Steps' option and set it to 6. Your shape should now be a hexagon.",
+      "hint": "In the right inspector, look for a number input labeled 'Sides' or 'Steps'. Type 6 and press Enter."
+    },
+    {
+      "title": "Resize the hexagon",
+      "instruction": "Set the dimensions: Width = 90, Length = 90, Height = 4. This gives you a coaster that's about 9cm across and 4mm thick — a good size.",
+      "hint": "W=90, L=90, H=4 in the dimension panel (bottom right)."
+    },
+    {
+      "title": "Duplicate the hexagon",
+      "instruction": "With the hexagon selected, press Ctrl+D to duplicate it. A copy appears right on top. Don't move it yet.",
+      "hint": "Ctrl+D duplicates the selected shape. The copy lands right on top of the original. It's selected automatically after duplicating."
+    },
+    {
+      "title": "Resize the duplicate smaller",
+      "instruction": "The duplicate should still be selected. Set it to: Width = 82, Length = 82, Height = 6. This slightly smaller hexagon will become the inner recessed area.",
+      "hint": "W=82, L=82, H=6. It's 8mm smaller than the outer hex, which will create the lip."
+    },
+    {
+      "title": "Switch the duplicate to Hole",
+      "instruction": "With the smaller hexagon still selected, find the inspector on the right and switch it from 'Solid' to 'Hole'. It turns gray/transparent.",
+      "hint": "Right inspector → Solid toggle → click Hole. The smaller hex goes gray."
+    },
+    {
+      "title": "Align both shapes perfectly",
+      "instruction": "Select both hexagons (Ctrl+A). Click the 'Align' button in the top toolbar. In the alignment dialog, center them on both X and Y axes. This makes sure they're perfectly stacked.",
+      "hint": "Ctrl+A to select all, then click the Align button in the top toolbar. Choose 'Center' for both horizontal and vertical. This perfectly overlaps them."
+    },
+    {
+      "title": "Move the hole upward",
+      "instruction": "Click just the hole-hexagon to select it (click on the gray shape). In the dimension panel, change the Z position (height) to 2. This lifts the hole up 2mm, creating a 2mm lip around the bottom edge.",
+      "hint": "Select only the gray hole hexagon. In the bottom panel, find the Z position field. Set Z=2. The hole is now raised 2mm off the ground, which means the bottom 2mm stays solid as the rim."
+    },
+    {
+      "title": "Group both shapes",
+      "instruction": "Select everything (Ctrl+A) and Group (Ctrl+G). The hole hexagon should cut into the solid, leaving a recessed center with a raised lip around the edge.",
+      "hint": "Ctrl+A then Ctrl+G. You should see a hexagon with a slight rim around the outer edge. That rim is your coaster's lip."
+    },
+    {
+      "title": "Add anti-slip bumps (optional)",
+      "instruction": "Optional: drag 4 small Cylinders onto the workplane. Set each to W=5, L=5, H=2. Position them on the bottom of the coaster — one near each corner. These are rubber-foot nubs that keep the coaster from sliding.",
+      "hint": "4 cylinders, each W=5, L=5, H=2. Place them on the underside corners. Use top view (press 2) to position them evenly spaced. Group everything when done."
+    },
+    {
+      "title": "Inspect your coaster",
+      "instruction": "Orbit around (right-click drag). You should see a hexagonal coaster with a recessed inner area and a raised rim around the edge. If you added bumps, flip it over to check.",
+      "hint": "Right click drag to orbit. Tilt the view to see the recessed area and the lip. Looking coaster-shaped? nice."
+    },
+    {
+      "title": "Export as STL",
+      "instruction": "Export → .STL. Print with 20% infill. This makes a great first print — flat bottom, stable, actually useful.",
+      "hint": "Top right → Export → STL. Flat objects like this print great without supports."
+    }
+  ]
+}

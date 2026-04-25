@@ -1,0 +1,81 @@
+{
+  "id": "luggage-tag",
+  "title": "Customizable Tag",
+  "description": "a luggage tag with your info on it. lose your bag? not anymore.",
+  "difficulty": 3,
+  "estimatedMinutes": 20,
+  "requiresCompletion": ["keychain"],
+  "skillsLearned": ["text tool deep dive", "alignment", "scribble tool"],
+  "steps": [
+    {
+      "title": "Open a new design",
+      "instruction": "New design in Tinkercad. You know the move.",
+      "hint": "Dashboard → Create new design."
+    },
+    {
+      "title": "Create the main tag body",
+      "instruction": "Drag a Box onto the workplane. Set dimensions: Width = 80, Length = 45, Height = 4. This is the main body of the luggage tag.",
+      "hint": "W=80, L=45, H=4. A flat rectangle, like a credit card but thicker."
+    },
+    {
+      "title": "Round the corners with cylinders",
+      "instruction": "Drag a Cylinder onto the workplane. Set it to W=10, L=10, H=6. Switch it to Hole. We'll use 4 of these to round the corners of the tag.",
+      "hint": "Cylinder: W=10, L=10, H=6, set to Hole. This is the first corner rounding cutter."
+    },
+    {
+      "title": "Position the first corner hole",
+      "instruction": "Move the cylinder-hole to one corner of the tag. In top view (press '2'), position it just outside the corner so it cuts a rounded shape into the tag. The center of the cylinder should be roughly at the corner of the tag.",
+      "hint": "Top view (press 2). Drag the cylinder so its center is right at the corner of the rectangle. It'll cut a quarter-circle bite out of the corner."
+    },
+    {
+      "title": "Duplicate and place the remaining 3 corner holes",
+      "instruction": "Ctrl+D to duplicate the cylinder-hole. Move the copy to the opposite corner. Ctrl+D again, place that one. Ctrl+D one more time for the last corner. All 4 corners should now have a cylinder hole.",
+      "hint": "Ctrl+D three more times. Place each at a different corner. Use top view (press 2) to position accurately. Each cylinder center should be at a corner of the rectangle."
+    },
+    {
+      "title": "Add the strap hole",
+      "instruction": "Drag another Cylinder. Set W=10, L=10, H=6. Switch to Hole. Position it at the left end, centered vertically, about 8mm from the edge. This is the hole where the luggage strap goes through.",
+      "hint": "W=10, L=10, H=6, Hole. In top view, center it vertically (top-to-bottom) and place it near the left edge of the tag."
+    },
+    {
+      "title": "Add your name with the Text tool",
+      "instruction": "From the right panel, drag a Text shape onto the workplane. In the inspector, type your name. Set the font size or scale it so the text is readable. Set Height = 2 so it's a thin raised label.",
+      "hint": "Drag Text shape → type your name in the right inspector. H=2. Use the corner handles to scale it so it fits on the tag without going over the edges."
+    },
+    {
+      "title": "Position the name text",
+      "instruction": "Move the name text to the upper half of the tag. Use top view (press '2') to center it left-right on the tag (avoiding the strap hole area).",
+      "hint": "Top view (2). Center the text horizontally. Place it in the upper portion of the tag, leaving room for more text below."
+    },
+    {
+      "title": "Add a second line of text",
+      "instruction": "Drag another Text shape. Type your phone number (or just a fake one for now). Set H=2, and scale it smaller than the name — this is the secondary line.",
+      "hint": "Second text shape → your number or contact info. H=2. Scale it to about 70% of the name text size."
+    },
+    {
+      "title": "Position the second text line",
+      "instruction": "Move the phone number text below the name text. Use top view to align them — ideally they should be left-aligned or centered together on the tag.",
+      "hint": "Top view (2). Place the second line directly below the name. If you want them to align, select both texts and use the Align tool (top toolbar) to left-align them."
+    },
+    {
+      "title": "Use Align to perfectly center the text",
+      "instruction": "Select both text shapes (Shift+click each). Then click the Align button in the top toolbar. Choose to center them horizontally relative to the tag (you may need to include the tag in the selection for this to work).",
+      "hint": "Select both texts + the main tag box. Click Align in toolbar. Center horizontally. This snaps all text to the horizontal center of the tag."
+    },
+    {
+      "title": "Group everything",
+      "instruction": "Select all shapes (Ctrl+A). Click Group (Ctrl+G or toolbar). All the corner holes, strap hole, and text should be applied to the tag body.",
+      "hint": "Ctrl+A then Ctrl+G. If the corners look weird, undo (Ctrl+Z) and recheck the corner cylinder positions."
+    },
+    {
+      "title": "Inspect the final tag",
+      "instruction": "Orbit around your tag. Check: rounded corners, strap hole on the side, raised name and contact info on the front. Flip it over to see the flat back.",
+      "hint": "Right click drag to orbit. The corners should be smooth curves, not sharp. The text should be raised bumps. The strap hole should go all the way through."
+    },
+    {
+      "title": "Export as STL",
+      "instruction": "Export → .STL. Print at 20% infill. If you want it durable for real travel, try 40% infill. You can thread a zip tie or cable tie through the strap hole.",
+      "hint": "Top right → Export → STL. For a real luggage tag, print in PETG or ABS for heat resistance."
+    }
+  ]
+}

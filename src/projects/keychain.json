@@ -1,0 +1,75 @@
+{
+  "id": "keychain",
+  "title": "Simple Keychain",
+  "description": "a flat tag with your name on it. basic but iconic.",
+  "difficulty": 1,
+  "estimatedMinutes": 10,
+  "skillsLearned": ["box tool", "hole tool", "grouping", "text tool"],
+  "steps": [
+    {
+      "title": "Open a new design",
+      "instruction": "In Tinkercad, click the big orange 'Create new design' button. You should see a gray grid workplane in the middle of the screen. That gray plane is where we build stuff.",
+      "hint": "If you're on the dashboard, look for a big orange button near the top left. Click it and a fresh workspace opens."
+    },
+    {
+      "title": "Drag a Box onto the workplane",
+      "instruction": "On the right side panel, find the red Box shape (it's the first one). Click and drag it onto the gray grid. Drop it anywhere — we'll fix the size next.",
+      "hint": "The shape panel is on the right side of the screen. The Box is the first shape, it's a red cube icon. Just drag it out onto the gray grid."
+    },
+    {
+      "title": "Resize the box to keychain size",
+      "instruction": "Click the box to select it. Little white handles appear around it. In the bottom-right dimension panel, type: Width = 60, Length = 25, Height = 4. Press Enter after each number.",
+      "hint": "When a shape is selected, you'll see a small panel at the bottom right with W, L, H fields. Click each field, type the number, and hit Tab or Enter to confirm."
+    },
+    {
+      "title": "Add a hole for the keyring",
+      "instruction": "From the right panel, drag another Box onto the workplane. We'll turn it into a hole. With it selected, look at the inspector on the right — switch it from 'Solid' to 'Hole' (there's a toggle or dropdown at the top of the inspector).",
+      "hint": "After placing the second box, look at the Shape panel on the right side. At the top you'll see 'Solid' selected. Click 'Hole' to switch it. The box will turn gray/transparent."
+    },
+    {
+      "title": "Resize the hole",
+      "instruction": "With the hole-box selected, set its dimensions: Width = 6, Length = 6, Height = 6. This makes it a small square hole that a keyring can fit through.",
+      "hint": "Same as before — use the dimension panel at bottom right. W=6, L=6, H=6."
+    },
+    {
+      "title": "Position the hole at the end of the tag",
+      "instruction": "Drag the gray hole-box to the left end of your flat box. It should sit near the left edge, centered top-to-bottom. Use the top-down view (press '2' on your keyboard) to line it up.",
+      "hint": "Press '2' on your keyboard to switch to a flat top-down view. Drag the hole so it's about 5mm from the left edge of the tag, and centered widthwise. Hold Shift to snap to grid."
+    },
+    {
+      "title": "Add a Text shape",
+      "instruction": "In the right panel, scroll down to find the 'Text' shape. Drag it onto the workplane. By default it says 'Text' — we'll change that in the next step.",
+      "hint": "The Text shape is in the right panel. Scroll down past the basic shapes. It looks like a little 'T'. Drag it anywhere on the workplane for now."
+    },
+    {
+      "title": "Type your name into the text shape",
+      "instruction": "Click the Text shape to select it. In the inspector panel on the right, find the text field and type your name (or whatever you want on the tag). Keep it short — 8 characters max looks good.",
+      "hint": "With the text shape selected, look at the right inspector panel. There's a text input field. Click it and type your name. The 3D text will update in real time."
+    },
+    {
+      "title": "Resize and flatten the text",
+      "instruction": "With your text selected, set Height = 2, and resize Width and Length so it fits nicely on the tag. It should be smaller than the tag — aim for Width around 40, Length around 12.",
+      "hint": "Use the dimension panel (bottom right). Set H=2 so it's thin. Then adjust W and L until the text looks right on top of the tag. Don't worry about being exact."
+    },
+    {
+      "title": "Position the text on top of the tag",
+      "instruction": "Drag the text onto the tag so it's centered. Switch to the side view (press '1') to check it's sitting on top, not floating or sunk inside.",
+      "hint": "Press '1' for side view, '2' for top view. The text should be sitting on the surface of the tag. If it's floating, move it down. If it's inside, move it up."
+    },
+    {
+      "title": "Select everything and Group it",
+      "instruction": "Click and drag to select ALL your shapes (the tag, the hole box, and the text). Then click the 'Group' button in the top toolbar — it looks like shapes merging. This cuts the hole and fuses the text.",
+      "hint": "Click an empty spot and drag to draw a selection box around everything. Then hit the Group button at the top (or press Ctrl+G). Your hole should now be a real hole through the tag!"
+    },
+    {
+      "title": "Check your keychain looks right",
+      "instruction": "Spin the view around (right-click drag) to inspect your keychain. You should see a flat tag, a hole on one end, and your name on top. Looking good? We're almost done.",
+      "hint": "Right-click and drag to orbit the view. Make sure the hole goes all the way through and the text is raised on top."
+    },
+    {
+      "title": "Export as STL",
+      "instruction": "Click 'Export' in the top right corner of Tinkercad. Choose '.STL' format. Download the file. That's your print-ready keychain. Go print it!",
+      "hint": "Top right corner of Tinkercad — there's an 'Export' button. Click it, choose STL, and download. Some slicers also accept .OBJ if STL gives issues."
+    }
+  ]
+}
